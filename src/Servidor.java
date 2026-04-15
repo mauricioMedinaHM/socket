@@ -140,7 +140,7 @@ public class Servidor {
     /**
      * Evaluador de expresiones matematicas sin librerias externas.
      * Soporta: +  -  *  /  parentesis  numeros decimales
-     * Implementacion: analizador descendente recursivo
+     * Implementacion: analizador descendente recursivo0
      */
     private static double evaluar(final String expr) {
         return new Object() {
